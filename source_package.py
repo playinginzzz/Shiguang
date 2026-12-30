@@ -3,7 +3,8 @@ from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 import re
 ROOT = Path(__file__).resolve().parent
-NAMES = """appearance.py
+NAMES = """.gitignore
+appearance.py
 batch_capacity.py
 browsing.py
 build.ps1
