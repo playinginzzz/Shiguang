@@ -3,7 +3,10 @@ from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 import re
 ROOT = Path(__file__).resolve().parent
-NAMES = """.gitignore
+NAMES = """licenses/GPL-3.0-only.txt
+licenses/LGPL-3.0-only.txt
+licenses/NOTICE.txt
+.gitignore
 appearance.py
 batch_capacity.py
 browsing.py

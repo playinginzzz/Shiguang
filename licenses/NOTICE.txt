@@ -1,0 +1,15 @@
+Shiguang Studio 3.2.0 • Windows x64
+
+Qt 6.9.3, PySide6 Essentials 6.9.3 and shiboken6 6.9.3
+Copyright The Qt Company Ltd. and contributors. Used under LGPL version 3.
+See LGPL-3.0-only.txt and GPL-3.0-only.txt. These shared libraries are
+distributed separately under _internal. You may replace them with compatible
+modified versions and reverse engineer the application to debug such changes.
+Corresponding source distributions and build instructions:
+https://download.qt.io/archive/qt/6.9/6.9.3/submodules/
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.9.3-src/
+https://code.qt.io/cgit/pyside/pyside-setup.git/?h=v6.9.3
+
+Additional notices are included for Python, Pillow and PyInstaller.
+
+
